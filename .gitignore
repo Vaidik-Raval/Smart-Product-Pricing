@@ -1,0 +1,272 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# pdm
+.pdm.toml
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Machine Learning & Data Science
+# Model files
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+*.model
+*.pb
+*.onnx
+*.tflite
+trained_model_*.pkl
+model_*.pkl
+
+# Dataset files (large)
+*.csv
+!sample_test.csv
+!sample_test_out.csv
+# Keep sample files but exclude large datasets
+dataset/train.csv
+dataset/test.csv
+test_out*.csv
+
+# Downloaded images
+images/
+downloads/
+data/raw/
+data/processed/
+
+# Tensorboard logs
+logs/
+tensorboard_logs/
+runs/
+
+# MLflow
+mlruns/
+mlflow/
+
+# Weights & Biases
+wandb/
+
+# Optuna
+optuna_studies/
+*.db
+
+# Experiment outputs
+experiments/
+outputs/
+results/
+submissions/
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Archives
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+*.db
+
+# Configuration files with sensitive data
+config.ini
+secrets.json
+.secrets
+credentials.json
+
+# Backup files
+*~
+*.bak
+*.backup
+*.old
+*.orig
+*.swp
+*.swo
+
+# Documentation builds
+docs/_build/
+docs/build/
+
+# LaTeX
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# R (if any R scripts are added)
+.Rhistory
+.RData
+.Rproj.user
+
+# MATLAB (if any MATLAB files are added)
+*.asv
+*.m~
+
+# Custom project-specific ignores
+# Submission files (keep local, don't commit to avoid cheating)
+test_out_new_*.csv
+submission_*.csv
+final_predictions.csv
+
+# Hyperparameter tuning results
+hyperopt_trials/
+optuna_study.db
+
+# Large embeddings/features
+embeddings/
+features/
+feature_store/
+
+# Cache directories
+.cache/
+cache/
+__cache__/
+
+# Notebook outputs (optional - remove if you want to keep outputs)
+# *.ipynb
+
+# API keys and tokens
+.env.local
+.env.*.local
+api_keys.txt
+tokens.txt
